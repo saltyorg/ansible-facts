@@ -164,6 +164,24 @@
       "labels": ["dependencies", "rust", "major"]
     },
     {
+      "description": "dtolnay/rust-toolchain pins master by commit; zizmor fails when it drifts, so update immediately",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchPackageNames": [
+        "dtolnay/rust-toolchain"
+      ],
+      "matchUpdateTypes": [
+        "digest"
+      ],
+      "groupName": null,
+      "schedule": [
+        "at any time"
+      ],
+      "minimumReleaseAge": "0 days",
+      "automerge": true
+    },
+    {
       "description": "Saltyorg actions are referenced by published release tag and reviewed manually",
       "matchManagers": [
         "github-actions"
