@@ -127,7 +127,7 @@ jobs:
           persist-credentials: false
 
       - name: Run jactionlint with ShellCheck
-        uses: saltyorg/github-actions/jactionlint@v1.5.4
+        uses: saltyorg/github-actions/jactionlint@v1.6.0
 
       - name: Run zizmor
         env:
